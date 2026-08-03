@@ -47,14 +47,21 @@ Every feature image renders **508 px wide** inside the email's 520 px content
 column. Export at **2× that size** so it stays sharp on retina screens. Each
 screenshot keeps its own native aspect ratio — they are deliberately not uniform.
 
-| File | Export at (2×) | Renders at |
+| File | Shipped at (2×) | Renders at |
 |---|---|---|
-| `refer-and-earn.png` | 1016 × 676 | 508 × 338 |
-| `track-your-commission.png` | 1016 × 734 | 508 × 367 |
-| `offer-and-compare.png` | 1016 × 628 | 508 × 314 |
-| `marketing-hub.png` | 1016 × 612 | 508 × 306 |
-| `ai-agent.png` | 1016 × 258 | 508 × 129 |
+| `refer-and-earn.png` | 1400 × 932 | 508 × 338 |
+| `track-your-commission.png` | 1094 × 790 | 508 × 367 |
+| `offer-and-compare.png` | 1986 × 1228 | 508 × 314 |
+| `marketing-hub.png` | 2294 × 1382 | 508 × 306 |
+| `ai-agent.png` | 1454 × 368 | 508 × 129 |
 | `logo/unicorn-logo-192.png` | 192 × 192 | 96 × 96 |
+
+Each `*-1x-reference.png` alongside is the exact source-canvas size, kept for
+reference only — the email does not link to them.
+
+All five feature images were rebuilt from HTML and rendered in headless Chrome,
+so the text is vector-sharp rather than resampled. Source markup lives outside
+this repo; ask Claude to regenerate if the data needs to change.
 
 Two of these need a tighter crop before export or the text will be unreadable at
 508 px:
